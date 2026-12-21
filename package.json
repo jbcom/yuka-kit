@@ -99,7 +99,7 @@
     "verify": "pnpm run verify:dependency-currency && pnpm run test:dependency-currency-bootstrap && pnpm run test:release-workflows && pnpm run typecheck && pnpm run test:coverage && pnpm run build && node scripts/smoke-package.mjs && pnpm run smoke:consumer && pnpm dlx publint && pnpm dlx @arethetypeswrong/cli --pack . && pnpm run docs:build"
   },
   "dependencies": {
-    "@noble/hashes": "2.4.0"
+    "@noble/hashes": "2.5.0"
   },
   "peerDependencies": {
     "koota": "0.6.6",
@@ -111,12 +111,12 @@
     }
   },
   "devDependencies": {
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@vitest/coverage-v8": "5.1.2",
     "esbuild": "0.28.2",
     "koota": "0.6.6",
-    "typescript": "7.0.2",
-    "vite": "8.4.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.4",
     "vitest": "5.1.2",
     "yaml": "2.9.1",
     "yuka": "0.7.8"
